@@ -770,3 +770,4 @@ elif sidebar_choice == "Offline":
     if offline_mgr.sync_history:
         st.markdown("### Synced Records")
         st.table(pd.DataFrame(offline_mgr.sync_history))
+
